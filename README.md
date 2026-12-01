@@ -10,7 +10,7 @@ Un agente de IA que conecta **Notion** y **Google Calendar** para capturar mis i
 
 Trabajo de 8 a. m. a 6 p. m., paso 4 horas al día en el bus y, además, estudio Machine Learning, aprendo GitHub, avanzo mi tesis y tengo citas personales. Mis ideas quedaban sueltas en notas y mi calendario no reflejaba lo que realmente quería avanzar.
 
-## 💡 La solución
+## 💡 La idea y solución
 
 Le escribo al agente como le escribiría a una asistente:
 
